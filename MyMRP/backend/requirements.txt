@@ -1,0 +1,23 @@
+# --- Core Framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+
+# --- Database & ORM ---
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+# Use asyncpg if you prefer asynchronous database sessions
+asyncpg==0.29.0
+
+# --- Data Validation ---
+pydantic==2.9.2
+pydantic-settings==2.4.0
+
+# --- Authentication & Security ---
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.9
+
+# --- Utilities & Environment ---
+python-dotenv==1.0.1
+requests==2.32.3
+alembic==1.13.2  # For database migrations
